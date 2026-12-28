@@ -78,3 +78,8 @@
 
 > ملاحظة: أسماء zhenbai123/reanimate وmotion-design-skill وmg-styles-15 وhtml-to-video وسلسلة zhenbai123/remotion-* (31 اسمًا) لا توجد كمستودعات منفصلة (404 عند الفحص 2026-12-28)؛ الأصول موجودة أصلًا في القسمين أعلاه أو داخل حزمة GPT-code-video-skills.
 > روابط matheusceltic.com العشرون مرجع خارجي فقط، ليست GitHub، ولم يُثبّت منها شيء.
+
+
+## إضافة 28 ديسمبر 2026 — دروس صعبة
+
+11. OatruDev/muse-hard-lessons-skills — https://github.com/OatruDev/muse-hard-lessons-skills — 9 مهارات تعليمية من إخفاقات وكلاء حقيقية، MIT.
