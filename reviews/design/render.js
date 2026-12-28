@@ -12,10 +12,14 @@ const dir = path.dirname(path.resolve(file));
 const out = process.argv[3] || path.join('out', m.id);
 
 const ready = {
-  duel: () => m.teams.every(t => t.duel),
-  stars: () => m.teams.every(t => t.stars?.length) && new Set(m.teams.map(t => t.stars.length)).size === 1,
-  score: () => m.teams.every(t => Number.isInteger(t.score)) && m.resultLine,
-  absence: () => m.absence
+  duel: () => m.teams?.every(t => t.duel),
+  stars: () => m.teams?.every(t => t.stars?.length) && new Set(m.teams.map(t => t.stars.length)).size === 1,
+  score: () => m.teams?.every(t => Number.isInteger(t.score)) && m.resultLine,
+  absence: () => m.absence,
+  ratings: () => m.ratings?.players?.length,
+  points: () => m.teams?.every(t => t.points != null && t.rank != null),
+  h2h: () => m.h2h?.meetings?.length === 2 && m.h2h.absence,
+  resultFact: () => m.resultFact && m.teams?.every(t => Number.isInteger(t.score))
 };
 
 (async () => {

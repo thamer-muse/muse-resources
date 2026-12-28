@@ -1,0 +1,65 @@
+{
+  "id": "example-after",
+  "badge": "مثال، أرقام غير حقيقية",
+  "scenes": [
+    {
+      "type": "question",
+      "seconds": 2.4,
+      "theme": "pink",
+      "title": "من عوض توني؟",
+      "note": "الأهلي لعب دونه أمام نيوم"
+    },
+    {
+      "type": "versus",
+      "seconds": 2.8,
+      "kicker": "نهاية المباراة",
+      "title": "نيوم والأهلي",
+      "sides": [
+        {
+          "name": "نيوم",
+          "value": 1,
+          "from": 0
+        },
+        {
+          "name": "الأهلي",
+          "value": 1,
+          "from": 0
+        }
+      ]
+    },
+    {
+      "type": "number",
+      "seconds": 2.8,
+      "title": "[اسم اللاعب]",
+      "value": 1,
+      "from": 0,
+      "label": "سجل هدف الأهلي الوحيد",
+      "side": 1
+    },
+    {
+      "type": "versus",
+      "seconds": 2.8,
+      "title": "النقاط بعد المباراة",
+      "sides": [
+        {
+          "name": "نيوم",
+          "value": 24,
+          "from": 23,
+          "note": "كان 23 نقطة"
+        },
+        {
+          "name": "الأهلي",
+          "value": 35,
+          "from": 34,
+          "note": "كان 34 نقطة"
+        }
+      ]
+    },
+    {
+      "type": "question",
+      "seconds": 2.4,
+      "title": "هل افتقد الأهلي توني؟",
+      "note": "اكتب رأيك في التعليقات"
+    }
+  ]
+}
