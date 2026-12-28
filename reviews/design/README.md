@@ -51,13 +51,13 @@ node video.js matches/2027-01-01-neom-ahli.json ../2027-01-01-neom-ahli
 
 ## بيانات المباراة الأولى
 
-ملف نيوم والأهلي فحص يوم 28 ديسمبر. أعد فحصه قبل التسليم ويوم المباراة:
+ملف نيوم والأهلي فحص يوم 28 ديسمبر، وأرقام توني مشروحة في [خطة الإحصائيات](../stats-plan.md). أعد فحصه قبل التسليم ويوم المباراة:
 
 | الرقم | المصدر |
 |---|---|
 | توني 20 هدفًا في 14 مباراة | [رويترز عبر العربية](https://english.alarabiya.net/sports/2026/12/16/al-ahli-s-toney-eclipses-ronaldo-s-saudi-pro-league-scoring-milestone)، [ESPN](https://www.espn.com/soccer/stats/_/league/ksa.1) |
 | الأهلي 40 هدفًا | [ويكيبيديا](https://en.wikipedia.org/wiki/2026%E2%80%9327_Saudi_Pro_League)، ومجموع نتائج مبارياته الـ16 |
-| غيابه أمام الفيحاء (فوز 3-2) | [كووورة](https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B9%D8%A7%D8%AF-%D9%84%D9%8A%D9%8F%D9%83%D9%85%D9%84-%D9%85%D8%A7-%D8%A8%D8%AF%D8%A7%D9%94%D9%87--%D8%A7%D9%84%D8%A7%D9%94%D9%87%D9%84%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D9%86%D8%AC%D9%85%D9%87-%D8%A7%D9%84%D8%A7%D9%94%D9%88%D9%84-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D9%82%D8%B9%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/blt1af85984d428b3b3) |
+| غيابه أمام الفيحاء (فوز 3-2) | [الرياضية](https://arriyadiyah.com/903678/) |
 | غيابه أمام الشباب (خسارة 6-1) | [The National](https://www.thenationalnews.com/sport/football/2026/10/31/spl-al-shabab-crush-al-ahli-after-yannick-carrasco-hat-trick/) |
 | إيقافه أمام نيوم | [365Scores](https://www.365scores.com/ar/news/magazine/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D9%81%D9%82%D8%AF-%D8%A3%D8%AD%D8%AF-%D8%A3%D9%87%D9%85-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1%D9%87-%D9%81%D9%8A-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%86%D9%8A/) |
 | لاكازيت 7، بن رحمة 5، ترينكاو 6، بوندارينكو 3 | [كورابيا](https://www.korabia.net/player/statistics?seasonId=2087017292&filterType=1)، و[ESPN](https://www.espn.com/soccer/stats/_/league/ksa.1) للثلاثة الأوائل |
