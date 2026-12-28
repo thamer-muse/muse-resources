@@ -18,7 +18,8 @@ const ready = {
   absence: () => m.absence,
   ratings: () => m.ratings?.players?.length,
   points: () => m.teams?.every(t => t.points != null && t.rank != null),
-  h2h: () => m.h2h?.meetings?.length === 2 && m.h2h.absence,
+  compare: () => m.compare?.items?.length === 2 && m.period,
+  h2h: () => m.h2h?.meetings?.length === 2 && m.h2h.absence && m.h2h.cover,
   resultFact: () => m.resultFact && m.teams?.every(t => Number.isInteger(t.score))
 };
 
