@@ -1,0 +1,6 @@
+{
+  "name": "match-design",
+  "private": true,
+  "scripts": { "render": "node render.js", "video": "node video.js" },
+  "dependencies": { "playwright": "^1.50.0" }
+}
