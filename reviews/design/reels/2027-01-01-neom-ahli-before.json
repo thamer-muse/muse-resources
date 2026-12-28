@@ -1,0 +1,64 @@
+{
+  "id": "2027-01-01-neom-ahli-before",
+  "checkedOn": "2026-12-28",
+  "scenes": [
+    {
+      "type": "number",
+      "seconds": 2.8,
+      "kicker": "نيوم والأهلي، الجمعة 5:00 مساءً",
+      "title": "أهداف نيوم في الأهلي",
+      "value": 0,
+      "label": "في مباراتين بدوري روشن"
+    },
+    {
+      "type": "versus",
+      "seconds": 2.4,
+      "kicker": "أغسطس 2025",
+      "title": "في جدة",
+      "sides": [
+        {
+          "name": "نيوم",
+          "value": 0
+        },
+        {
+          "name": "الأهلي",
+          "value": 1,
+          "from": 0
+        }
+      ]
+    },
+    {
+      "type": "versus",
+      "seconds": 2.4,
+      "kicker": "يناير 2026",
+      "title": "في تبوك",
+      "sides": [
+        {
+          "name": "نيوم",
+          "value": 0
+        },
+        {
+          "name": "الأهلي",
+          "value": 3,
+          "from": 0
+        }
+      ]
+    },
+    {
+      "type": "number",
+      "seconds": 3,
+      "title": "توني سجل في الاثنتين، ويغيب هذه المرة",
+      "value": 2,
+      "from": 0,
+      "label": "هدفان لتوني من 4 أهداف للأهلي",
+      "side": 1
+    },
+    {
+      "type": "question",
+      "seconds": 2.6,
+      "theme": "pink",
+      "title": "هل يسجل نيوم أول أهدافه في الأهلي؟",
+      "note": "اكتب توقعك للنتيجة"
+    }
+  ]
+}
