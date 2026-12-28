@@ -52,3 +52,29 @@
 4. [muse-active-learning](https://github.com/shuo4476-ship-it/muse-active-learning)
 5. [muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill)
 6. [awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills)
+## إضافات 28 ديسمبر 2026
+
+المصادر:
+- https://x.com/4xu/status/2137149811493130573
+- https://x.com/xuliang198241/status/2136605411369422954
+- https://x.com/lwssfxhj/status/2136205524370637271
+- https://x.com/linwzot/status/2136061831970279693
+- https://x.com/liamzain43/status/2135532835054457026
+- https://x.com/iskunzhenbai/status/2135538378074452164
+- https://x.com/linwzot/status/2135216255754018923
+
+### مشاريع جديدة مؤكدة (10)
+
+1. [openai/skills](https://github.com/openai/skills) — كتالوج مهارات Codex (pdf, figma-implement-design, gh-fix-ci, vercel-deploy)
+2. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — بحث اجتماعي آخر 30 يومًا
+3. [openai/plugins](https://github.com/openai/plugins) — إضافات OpenAI ومنها build-web-apps
+4. [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub) — كتالوج مهارات ومساعدين لـ Muse
+5. [mem0ai/mem0](https://github.com/mem0ai/mem0) — طبقة ذاكرة للوكلاء
+6. [Rick-newbit/memory-curator](https://github.com/Rick-newbit/memory-curator) — مهارة تنظيم ذاكرة طويلة الأمد
+7. [vercel-labs/skills](https://github.com/vercel-labs/skills) — أداة npx skills ومهارة find-skills
+8. [Chisiki1/muse-agent-operations-kit](https://github.com/Chisiki1/muse-agent-operations-kit) — عدة تشغيل وكيل شخصي (Daming-OS)
+9. [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) — حزمة مهارات فيديو بالكود (تشمل سلسلة remotion-* كأدلة داخل الحزمة، لا مستودعات منفصلة)
+10. [larashero3-dotcom/lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) — مهارة تقليل نبرة الذكاء الاصطناعي
+
+> ملاحظة: أسماء zhenbai123/reanimate وmotion-design-skill وmg-styles-15 وhtml-to-video وسلسلة zhenbai123/remotion-* (31 اسمًا) لا توجد كمستودعات منفصلة (404 عند الفحص 2026-12-28)؛ الأصول موجودة أصلًا في القسمين أعلاه أو داخل حزمة GPT-code-video-skills.
+> روابط matheusceltic.com العشرون مرجع خارجي فقط، ليست GitHub، ولم يُثبّت منها شيء.
