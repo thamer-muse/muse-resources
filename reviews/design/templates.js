@@ -41,12 +41,12 @@ const when = (m, s) => `<p style="font-size:${s}px;font-weight:700;color:${C.lil
 const badge = (b, size = 32) => b ? `<b style="background:${C.paper};color:${C.ink};border-radius:14px;padding:8px 24px;font-size:${size}px;white-space:nowrap">${esc(b)}</b>` : '';
 const head = (kicker, b, size = 36) => `<div style="display:flex;justify-content:space-between;align-items:center;gap:20px"><p style="font-size:${size}px;font-weight:700;color:${C.lilac}">${esc(kicker)}</p>${badge(b)}</div>`;
 // نتيجة باسم كل فريق فوق رقمه، حتى لا يلتبس ترتيب 1-0 في العربية
-const scores = (names, vals, size, label, gap = 24) => grid(names.map((n, i) => `<div style="text-align:center;min-width:0"><div style="${display};font-size:${label}px;line-height:1.7;margin-bottom:8px">${esc(n)}</div>${tile(vals[i], size, SIDE[i], 'padding:0')}</div>`).join(''), gap);
+const scores = (names, vals, size, label, gap = 24) => grid(names.map((n, i) => `<div style="text-align:center;min-width:0"><div style="${display};font-size:${label}px;line-height:1.7;margin-bottom:14px">${esc(n)}</div>${tile(vals[i], size, SIDE[i], 'padding:0')}</div>`).join(''), gap);
 const meeting = i => ({ size: [1080, 1350], needs: 'h2h', html(m) {
   const g = m.h2h.meetings[i];
   return page(1080, 1350, wrap(head(g.date) + `<h1 style="font-size:92px">${esc(g.title)}</h1><div style="margin:auto 0">${scores(m.h2h.names, g.scores, 440, 68)}</div><p style="font-size:44px;font-weight:700">${esc(g.note)}</p>`, T.safe.post));
 } });
-const compare = (m, size, h, label, pad) => wrap(head(m.compare.kicker) + `<h1 style="font-size:${h}px">${esc(m.compare.question)}</h1><div style="margin:auto 0">${grid(m.compare.items.map((c, i) => `<div style="min-width:0;background:${C.ink2};border-radius:32px;padding:20px 32px 30px"><div style="${display};font-size:60px;line-height:1.7">${esc(c.name)}</div>${tile(c.value, size, SIDE[i], 'padding:0')}<p style="font-size:${label}px;line-height:1.4;font-weight:700;margin-top:20px">${esc(c.label)}</p></div>`).join(''))}</div><p style="font-size:32px;color:${C.lilac}">${esc(m.period)}</p>`, pad);
+const compare = (m, size, h, label, pad) => wrap(head(m.compare.kicker) + `<h1 style="font-size:${h}px">${esc(m.compare.question)}</h1><div style="margin:auto 0">${grid(m.compare.items.map((c, i) => `<div style="min-width:0;background:${C.ink2};border-radius:32px;padding:20px 32px 30px"><div style="${display};font-size:56px;line-height:1.7;margin-bottom:14px">${esc(c.name)}</div>${tile(c.value, size, SIDE[i], 'padding:0')}<p style="font-size:${label}px;line-height:1.4;font-weight:700;margin-top:20px">${esc(c.label)}</p></div>`).join(''))}</div><p style="font-size:32px;color:${C.lilac}">${esc(m.period)}</p>`, pad);
 
 module.exports = {
   // المواجهات. X: الصورة وحدها تكفي لفهم المعلومة.
