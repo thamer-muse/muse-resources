@@ -36,6 +36,7 @@ node reel.js reels/2027-01-01-neom-ahli-before.json ../2027-01-01-neom-ahli
 | `absence-post` و`absence-x` | غياب مؤثر: إنستغرام وX | 1080×1350 و1600×900 |
 | `h2h-x` | X: المواجهات السابقة في صورة واحدة | 1600×900 |
 | `h2h-post-1` إلى `h2h-post-4` | إنستغرام: المواجهات في 4 صور متتابعة | 1080×1350 |
+| `compare-x` و`compare-post` | X وإنستغرام: رقم واحد لكل نادٍ، بنفس الحجم | 1600×900 و1080×1350 |
 | `result-x` | X: النتيجة مع رقم واحد يفسرها | 1600×900 |
 | `ratings-post` | إنستغرام: أعلى 3 تقييمات من Sofascore | 1080×1350 |
 | `reel.js` | تيك توك: فيديو من مشاهد تكتبها في ملف داخل `reels/`، بالموسيقى ودونها | 1080×1920 |
@@ -76,6 +77,8 @@ node reel.js reels/2027-01-01-neom-ahli-before.json ../2027-01-01-neom-ahli
 | غيابه أمام الفيحاء (فوز 3-2) | [الرياضية](https://arriyadiyah.com/903678/) |
 | غيابه أمام الشباب (خسارة 6-1) | [The National](https://www.thenationalnews.com/sport/football/2026/10/31/spl-al-shabab-crush-al-ahli-after-yannick-carrasco-hat-trick/) |
 | إيقافه أمام نيوم | [365Scores](https://www.365scores.com/ar/news/magazine/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D9%81%D9%82%D8%AF-%D8%A3%D8%AD%D8%AF-%D8%A3%D9%87%D9%85-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1%D9%87-%D9%81%D9%8A-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%86%D9%8A/) |
+| الأهلي سجل 13 هدفًا في 8 مباريات خارج أرضه | [Sports Mole](https://www.sportsmole.co.uk/football/saudi-pro-league/results.html)، و[FBref](https://fbref.com/en/comps/70/Saudi-Pro-League-Stats) بقراءة دوم |
+| نيوم استقبل 9 أهداف في 8 مباريات على أرضه | [VJStats](https://www.vjstats.com/teams/4136/neom-sc)، و[FootyWow](https://footywow.com/saudi-arabia/pro-league/2026/teams/neom/)، ولم يثبت أنهما من مزودين مختلفين |
 | لاكازيت 7، بن رحمة 5، ترينكاو 6، بوندارينكو 3 | [كورابيا](https://www.korabia.net/player/statistics?seasonId=2087017292&filterType=1)، و[ESPN](https://www.espn.com/soccer/stats/_/league/ksa.1) للثلاثة الأوائل |
 
 الموسيقى في `music.m4a` من صنعنا، وتستخدم في كل فيديوهات الحساب.
