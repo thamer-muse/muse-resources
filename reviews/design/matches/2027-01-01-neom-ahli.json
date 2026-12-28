@@ -1,0 +1,124 @@
+{
+  "id": "2027-01-01-neom-ahli",
+  "checkedOn": "2026-12-28",
+  "when": "نيوم والأهلي، الجمعة 1 يناير، 5:00 مساءً",
+  "period": "دوري روشن 2026-2027، بعد 16 جولة",
+  "duelTitle": "من يحسم مواجهة تبوك؟",
+  "starsTitle": "من يسجل في المواجهة؟",
+  "voteTitle": "من يفوز؟",
+  "teams": [
+    {
+      "name": "نيوم",
+      "points": 23,
+      "rank": 7,
+      "score": null,
+      "duel": {
+        "name": "ألكسندر لاكازيت",
+        "stat": {
+          "value": 7,
+          "label": "أهداف"
+        },
+        "photo": {
+          "file": "../photos/lacazette.png",
+          "position": "50% 15%",
+          "credit": "Paté kroute، CC0",
+          "kitNote": "الصورة بقميص ليون، 2025"
+        }
+      },
+      "stars": [
+        {
+          "name": "لاكازيت",
+          "stat": {
+            "value": 7,
+            "label": "أهداف"
+          },
+          "photo": {
+            "file": "../photos/lacazette.png",
+            "credit": "Paté kroute، CC0"
+          }
+        },
+        {
+          "name": "سعيد بن رحمة",
+          "stat": {
+            "value": 5,
+            "label": "أهداف"
+          },
+          "photo": {
+            "file": "../photos/benrahma.jpg",
+            "credit": "Mohamed Assil Chaibainou، CC BY 4.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "الأهلي",
+      "points": 34,
+      "rank": 4,
+      "score": null,
+      "duel": {
+        "name": "ترينكاو",
+        "stat": {
+          "value": 6,
+          "label": "أهداف"
+        },
+        "photo": {
+          "file": "../photos/trincao.jpg",
+          "position": "50% 15%",
+          "credit": "Bryan Berlin، CC BY-SA 4.0",
+          "kitNote": "الصورة مع منتخب البرتغال، 2026"
+        }
+      },
+      "stars": [
+        {
+          "name": "ترينكاو",
+          "stat": {
+            "value": 6,
+            "label": "أهداف"
+          },
+          "photo": {
+            "file": "../photos/trincao.jpg",
+            "credit": "Bryan Berlin، CC BY-SA 4.0"
+          }
+        },
+        {
+          "name": "بوندارينكو",
+          "stat": {
+            "value": 3,
+            "label": "أهداف"
+          },
+          "photo": null
+        }
+      ]
+    }
+  ],
+  "absence": {
+    "kicker": "نيوم والأهلي، الجمعة 1 يناير",
+    "title": "توني يغيب عن الأهلي للإيقاف",
+    "part": 20,
+    "total": 40,
+    "unit": "من أهداف الأهلي في الدوري سجلها توني",
+    "context": "غاب مباراتين: فوز 3-2 على الفيحاء، وخسارة 6-1 من الشباب",
+    "question": "من يعوض غيابه؟",
+    "photo": {
+      "file": "../photos/toney.jpg",
+      "position": "50% 12%",
+      "credit": "Bryan Berlin، CC BY-SA 4.0"
+    },
+    "partLabel": "هدفًا لتوني في الدوري",
+    "shareTitle": "نصف أهداف الأهلي",
+    "matchesTitle": "غاب مباراتين هذا الموسم",
+    "matches": [
+      {
+        "opponent": "الفيحاء",
+        "result": "فوز",
+        "score": "3-2"
+      },
+      {
+        "opponent": "الشباب",
+        "result": "خسارة",
+        "score": "6-1"
+      }
+    ]
+  },
+  "resultLine": null
+}
