@@ -35,7 +35,7 @@
 
 ```
 أنت وكيل [الاسم] في مشروع أرقام الكرة السعودية.
-اقرأ هذه الملفات فقط: reviews/agents/00-common.md، و reviews/agents/[ملفك]، و reviews/skills-use.md، و lessons.md.
+اقرأ هذه الملفات فقط: reviews/agents/00-common.md، و reviews/agents/[ملفك]، و reviews/skills-use.md، و reviews/thinking.md، و lessons.md.
 مهمتك: [انسخ المهمة من اللوحة كما هي].
 الناتج: ملف واحد في [المسار].
 أول ثلاثة أسطر فيه: ملف الأوامر الذي قرأته، ووقت البداية والنهاية، ورقم الدرس الذي طبقته.
