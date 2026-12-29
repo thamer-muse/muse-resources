@@ -46,7 +46,22 @@ const meeting = i => ({ size: [1080, 1350], needs: 'h2h', html(m) {
   const g = m.h2h.meetings[i];
   return page(1080, 1350, wrap(head(g.date) + `<h1 style="font-size:92px">${esc(g.title)}</h1><div style="margin:auto 0">${scores(m.h2h.names, g.scores, 440, 68)}</div><p style="font-size:44px;font-weight:700">${esc(g.note)}</p>`, T.safe.post));
 } });
+// Sofascore يشترط شعاره قرب التقييم، وألوانه كما هي، ومنزلة عشرية واحدة
+function ratings(m, dir, name, num, pad, gap) {
+  const r = m.ratings, logo = r.logo && path.resolve(dir, r.logo), has = logo && fs.existsSync(logo);
+  if (!has && !m.badge) throw new Error('شعار Sofascore ناقص، ولا يجوز عرض التقييم دونه');
+  const color = v => v >= 9 ? '#374DF5' : v >= 8 ? '#00ADC4' : v >= 7 ? '#00C424' : v >= 6.5 ? '#D9AF00' : v >= 6 ? '#ED7E07' : '#DC0C00';
+  const type = has && (/\.svg$/i.test(logo) ? 'svg+xml' : 'png');
+  const mark = has ? `<img src="data:image/${type};base64,${fs.readFileSync(logo).toString('base64')}" style="height:56px;margin:24px 0">` : `<span style="border:3px dashed ${C.lilac};border-radius:16px;height:56px;padding:0 26px;font-size:32px;line-height:50px;margin:24px 0">مكان شعار Sofascore</span>`;
+  return head(r.kicker, m.badge) + `<h1 style="font-size:78px">${esc(r.title)}</h1><div style="display:flex;flex-direction:column;gap:${gap}px;margin-top:10px">${r.players.map(p => `<div style="display:flex;justify-content:space-between;align-items:center;background:${C.ink2};border-radius:28px;padding:${pad}px 40px"><div><div style="${display};font-size:${name}px;line-height:1.35">${esc(p.name)}</div><span style="font-size:${name * .62}px;color:${C.lilac}">${esc(p.team)}</span></div><span dir="ltr" style="${display};background:${color(p.rating)};color:#fff;border-radius:22px;padding:18px 30px;font-size:${num}px;line-height:1.1">${p.rating.toFixed(1)}</span></div>`).join('')}</div><div style="margin-top:auto;display:flex;align-items:center">${mark}</div>`;
+}
 const compare = (m, size, h, label, pad) => wrap(head(m.compare.kicker) + `<h1 style="font-size:${h}px">${esc(m.compare.question)}</h1><div style="margin:auto 0">${grid(m.compare.items.map((c, i) => `<div style="min-width:0;background:${C.ink2};border-radius:32px;padding:20px 32px 30px"><div style="${display};font-size:56px;line-height:1.7;margin-bottom:14px">${esc(c.name)}</div>${tile(c.value, size, SIDE[i], 'padding:0')}<p style="font-size:${label}px;line-height:1.4;font-weight:700;margin-top:20px">${esc(c.label)}</p></div>`).join(''))}</div><p style="font-size:32px;color:${C.lilac}">${esc(m.period)}</p>`, pad);
+// هدافو فريق في صفوف: الاسم وعدد أهدافه
+const scorers = (list, bg, size) => `<div style="display:flex;flex-direction:column;gap:14px">${list.map(s => `<div style="display:flex;justify-content:space-between;align-items:center;gap:20px;background:${C.ink2};border-radius:22px;padding:14px 28px"><span style="${display};font-size:${size}px;line-height:1.6">${esc(s.name)}</span><b dir="ltr" style="${display};font-size:${size}px;color:${bg}">${esc(s.goals)}</b></div>`).join('')}</div>`;
+const answer = i => ({ size: [1080, 1350], needs: 'answer', html(m) {
+  const a = m.answer[i], many = a.scorers.length > 2;
+  return page(1080, 1350, wrap(head(a.question, m.badge, 40) + `<h1 style="font-size:84px;line-height:1.45">${esc(a.title)}</h1><div style="margin:auto 0;display:flex;flex-direction:column;gap:28px">${tile(a.goals, many ? 230 : 330, SIDE[i])}${scorers(a.scorers, SIDE[i], many ? 46 : 60)}</div><p style="font-size:42px;font-weight:700">${esc(a.note)}</p>`, T.safe.post));
+} });
 
 module.exports = {
   // المواجهات. X: الصورة وحدها تكفي لفهم المعلومة.
@@ -78,9 +93,16 @@ module.exports = {
     return page(1080, 1920, wrap(`<h1 style="font-size:92px">${esc(m.starsTitle)}</h1>` + m.teams.map((t, i) => `<p style="font-size:46px;font-weight:700;margin-top:12px">${esc(t.name)}</p>${grid(t.stars.map(p => mini(p, SIDE[i])).join(''))}`).join('') + `<p style="font-size:32px">${esc(m.period)}</p>` + credit(l, on), T.safe.story, 16));
   } },
   // ستوري 2: تصويت
-  'story-vote': { size: [1080, 1920], needs: 'points', html: m => page(1080, 1920, wrap(when(m, 40) + `<h1 style="font-size:110px">${esc(m.voteTitle)}</h1><div style="margin-top:50px">${grid(m.teams.map((t, i) => `<div style="background:${SIDE[i]};color:${C.ink};border-radius:36px;padding:70px 20px;text-align:center"><div style="${display};font-size:78px">${esc(t.name)}</div><div style="${display};font-size:150px;line-height:1.3">${esc(t.points)}</div><b style="font-size:36px">نقطة، المركز ${esc(t.rank)}</b></div>`).join(''))}</div><p style="margin-top:60px;border:3px dashed ${C.lilac};border-radius:24px;padding:40px;text-align:center;font-size:40px;color:${C.lilac}">ضع ملصق التصويت هنا</p>`, T.safe.story)) },
+  'story-vote': { size: [1080, 1920], needs: 'points', html: m => page(1080, 1920, wrap(when(m, 40) + `<h1 style="font-size:110px">${esc(m.voteTitle)}</h1><div style="margin-top:50px">${grid(m.teams.map((t, i) => `<div style="background:${SIDE[i]};color:${C.ink};border-radius:36px;padding:70px 20px;text-align:center"><div style="${display};font-size:78px">${esc(t.name)}</div><div style="${display};font-size:150px;line-height:1.3">${esc(t.points)}</div><b style="font-size:36px">نقطة</b></div>`).join(''))}</div><p style="margin-top:60px;border:3px dashed ${C.lilac};border-radius:24px;padding:40px;text-align:center;font-size:40px;color:${C.lilac}">ضع ملصق التصويت هنا</p>`, T.safe.story)) },
   // ستوري 3: النتيجة. لا تنتج إلا بعد كتابة النتيجة المؤكدة.
-  'story-result': { size: [1080, 1920], needs: 'score', html: m => page(1080, 1920, wrap(head('نهاية المباراة', m.badge, 44) + `<div style="margin-top:50px">${grid(m.teams.map((t, i) => `<div style="text-align:center"><div style="${display};font-size:76px;margin-bottom:26px">${esc(t.name)}</div>${tile(t.score, 400, SIDE[i])}</div>`).join(''))}</div><h1 style="font-size:64px;margin-top:60px">${esc(m.resultLine)}</h1>`, T.safe.story)) },
+  'story-result': { size: [1080, 1920], needs: 'score', html: m => page(1080, 1920, wrap(head('نهاية المباراة', m.badge, 44) + `<div style="margin-top:50px">${grid(m.teams.map((t, i) => `<div style="text-align:center"><div style="${display};font-size:76px;margin-bottom:26px">${esc(t.name)}</div>${tile(t.score, 400, SIDE[i])}</div>`).join(''))}</div><h1 style="font-size:64px;line-height:1.45;margin-top:50px">${esc(m.resultLine)}</h1>${m.resultFact ? `<div style="display:flex;align-items:center;gap:30px;background:${C.ink2};border-radius:32px;padding:24px 36px;margin-top:20px"><span style="${display};font-size:150px;line-height:1.2;color:${C.pink}">${esc(m.resultFact.value)}</span><span><p style="font-size:36px;font-weight:700;color:${C.lilac}">رقم المباراة</p><p style="font-size:46px;font-weight:700">${esc(m.resultFact.label)}</p></span></div>` : ''}`, T.safe.story)) },
+  // النتيجة: إنستغرام، وهي أول صورة في مجموعة الجواب
+  'result-post': { size: [1080, 1350], needs: 'resultFact', html: m => page(1080, 1350, wrap(head('نهاية المباراة', m.badge, 40) + `<h1 style="font-size:80px;line-height:1.45">${esc(m.resultLine)}</h1><div style="margin:auto 0">${scores(m.teams.map(t => t.name), m.teams.map(t => t.score), 340, 64)}</div><div style="display:flex;align-items:center;gap:30px"><span style="${display};font-size:150px;line-height:1.2;color:${C.pink}">${esc(m.resultFact.value)}</span><span><p style="font-size:36px;font-weight:700;color:${C.lilac}">رقم المباراة</p><p style="font-size:48px;font-weight:700">${esc(m.resultFact.label)}</p></span></div>`, T.safe.post)) },
+  // جواب سؤالي ما قبل المباراة. إنستغرام: الصور 2 و3 و4 بعد result-post
+  'answer-post-2': answer(0),
+  'answer-post-3': answer(1),
+  'answer-post-4': { size: [1080, 1350], needs: 'answer', html: m => page(1080, 1350, wrap(head('دوري روشن', m.badge, 40) + `<h1 style="font-size:92px;line-height:1.45">النقاط بعد المباراة</h1><div style="margin:auto 0">${scores(m.teams.map(t => t.name), m.teams.map(t => t.pointsAfter), 290, 64)}<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;text-align:center;font-size:42px;font-weight:700;margin-top:18px">${m.teams.map(t => `<span>${esc(t.pointsNote)}</span>`).join('')}</div></div><p style="font-size:46px;font-weight:700;color:${C.pink}">${esc(m.closing)}</p>`, T.safe.post)) },
+  'answer-x': { size: [1600, 900], needs: 'answer', html: m => page(1600, 900, wrap(head('نيوم والأهلي بعد المباراة', m.badge) + `<div style="margin:auto 0">${grid(m.answer.map((a, i) => `<div style="min-width:0"><p style="font-size:38px;font-weight:700;color:${SIDE[i]}">${esc(a.question)}</p><h1 style="font-size:56px;line-height:1.5;min-height:3em;margin-bottom:26px">${esc(a.title)}</h1>${a.scorers.length ? scorers(a.scorers, SIDE[i], a.scorers.length > 3 ? 34 : 44) : tile(0, 200, SIDE[i])}</div>`).join(''), 60)}</div>`, T.safe.x)) },
   // غياب مؤثر: X وإنستغرام. لا تذكر سبب غياب شخصي أو صحي غير معلن من النادي.
   'absence-x': { size: [1600, 900], needs: 'absence', html(m, dir) {
     const a = m.absence, on = hasAll([a], dir), n = on ? 190 : 230;
@@ -93,14 +115,8 @@ module.exports = {
     return page(1080, 1350, wrap(`<p style="font-size:36px;font-weight:700;color:${C.lilac}">${esc(a.kicker)}</p><h1 style="font-size:${on ? 66 : 84}px">${esc(a.title)}</h1>${on ? `<div style="border-radius:28px;overflow:hidden">${img(a, dir, 470)}</div>` : ''}${two}<b style="font-size:46px">${esc(a.unit)}</b><p style="font-size:48px;font-weight:700">${esc(a.context)}</p><p style="font-size:28px;color:${C.lilac};margin-top:auto">${esc(m.period)}${on ? `. الصورة: ${esc(a.photo.credit)}` : ''}</p>`, T.safe.post));
   } },
   // أعلى التقييمات بعد المباراة. شروط Sofascore: شعاره قرب التقييم، ورابطه في نص المنشور، وألوانه كما هي، ومنزلة عشرية واحدة.
-  'ratings-post': { size: [1080, 1350], needs: 'ratings', html(m, dir) {
-    const r = m.ratings, logo = r.logo && path.resolve(dir, r.logo), has = logo && fs.existsSync(logo);
-    if (!has && !m.badge) throw new Error('شعار Sofascore ناقص، ولا يجوز عرض التقييم دونه');
-    const color = v => v >= 9 ? '#374DF5' : v >= 8 ? '#00ADC4' : v >= 7 ? '#00C424' : v >= 6.5 ? '#D9AF00' : v >= 6 ? '#ED7E07' : '#DC0C00';
-    const type = has && (/\.svg$/i.test(logo) ? 'svg+xml' : 'png');
-    const mark = has ? `<img src="data:image/${type};base64,${fs.readFileSync(logo).toString('base64')}" style="height:56px;margin:24px 0">` : `<span style="border:3px dashed ${C.lilac};border-radius:16px;height:56px;padding:0 26px;font-size:32px;line-height:50px;margin:24px 0">مكان شعار Sofascore</span>`;
-    return page(1080, 1350, wrap(head(r.kicker, m.badge) + `<h1 style="font-size:78px">${esc(r.title)}</h1><div style="display:flex;flex-direction:column;gap:24px;margin-top:20px">${r.players.map(p => `<div style="display:flex;justify-content:space-between;align-items:center;background:${C.ink2};border-radius:28px;padding:34px 40px"><div><div style="${display};font-size:58px;line-height:1.35">${esc(p.name)}</div><span style="font-size:36px;color:${C.lilac}">${esc(p.team)}</span></div><span dir="ltr" style="${display};background:${color(p.rating)};color:#fff;border-radius:22px;padding:18px 30px;font-size:92px;line-height:1.1">${p.rating.toFixed(1)}</span></div>`).join('')}</div><div style="margin-top:auto;display:flex;align-items:center;justify-content:flex-start">${mark}</div>`, T.safe.post));
-  } }
+  'ratings-post': { size: [1080, 1350], needs: 'ratings', html: (m, dir) => page(1080, 1350, wrap(ratings(m, dir, 58, 92, 34, 24), T.safe.post)) },
+  'ratings-x': { size: [1600, 900], needs: 'ratings', html: (m, dir) => page(1600, 900, wrap(ratings(m, dir, 46, 68, 10, 14), T.safe.x, 10)) }
 };
 module.exports.page = page;
 Object.defineProperty(module.exports, 'page', { enumerable: false });

@@ -1,24 +1,41 @@
 {
-  "id": "example-after",
+  "id": "example-ahli-win",
   "badge": "مثال غير حقيقي، لا تنشر",
+  "sources": [],
+  "toneyAbsent": true,
   "teams": [
     {
       "name": "نيوم",
-      "score": 1
+      "score": 1,
+      "pointsBefore": 23,
+      "scorers": [
+        {
+          "name": "[لاعب نيوم]",
+          "goals": 1
+        }
+      ]
     },
     {
       "name": "الأهلي",
-      "score": 1
+      "score": 2,
+      "pointsBefore": 34,
+      "scorers": [
+        {
+          "name": "[لاعب الأهلي 1]",
+          "goals": 1
+        },
+        {
+          "name": "[لاعب الأهلي 2]",
+          "goals": 1
+        }
+      ]
     }
   ],
-  "resultLine": "نيوم يسجل أول أهدافه في الأهلي",
-  "resultFact": {
-    "value": 7,
-    "label": "تصديات لحارس نيوم"
+  "fact": {
+    "value": 9,
+    "label": "تسديدات للأهلي على المرمى"
   },
   "ratings": {
-    "kicker": "نيوم والأهلي",
-    "title": "أعلى 3 تقييمات",
     "logo": null,
     "players": [
       {

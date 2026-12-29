@@ -1,0 +1,38 @@
+{
+  "id": "example-draw",
+  "badge": "مثال غير حقيقي، لا تنشر",
+  "sources": [],
+  "toneyAbsent": true,
+  "teams": [
+    {
+      "name": "نيوم",
+      "score": 1,
+      "pointsBefore": 23,
+      "scorers": [
+        {
+          "name": "[لاعب نيوم]",
+          "goals": 1
+        }
+      ]
+    },
+    {
+      "name": "الأهلي",
+      "score": 1,
+      "pointsBefore": 34,
+      "scorers": [
+        {
+          "name": "[لاعب الأهلي]",
+          "goals": 1
+        }
+      ]
+    }
+  ],
+  "fact": {
+    "value": 5,
+    "label": "تصديات لحارس الأهلي"
+  },
+  "ratings": {
+    "logo": null,
+    "players": []
+  }
+}
