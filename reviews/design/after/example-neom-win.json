@@ -1,0 +1,33 @@
+{
+  "id": "example-neom-win",
+  "badge": "مثال غير حقيقي، لا تنشر",
+  "sources": [],
+  "toneyAbsent": true,
+  "teams": [
+    {
+      "name": "نيوم",
+      "score": 2,
+      "pointsBefore": 23,
+      "scorers": [
+        {
+          "name": "[لاعب نيوم]",
+          "goals": 2
+        }
+      ]
+    },
+    {
+      "name": "الأهلي",
+      "score": 0,
+      "pointsBefore": 34,
+      "scorers": []
+    }
+  ],
+  "fact": {
+    "value": 7,
+    "label": "تصديات لحارس نيوم"
+  },
+  "ratings": {
+    "logo": null,
+    "players": []
+  }
+}

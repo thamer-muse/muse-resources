@@ -1,0 +1,28 @@
+{
+  "id": "2027-01-01-neom-ahli-after",
+  "badge": null,
+  "sources": [],
+  "toneyAbsent": null,
+  "teams": [
+    {
+      "name": "نيوم",
+      "score": null,
+      "pointsBefore": 23,
+      "scorers": []
+    },
+    {
+      "name": "الأهلي",
+      "score": null,
+      "pointsBefore": 34,
+      "scorers": []
+    }
+  ],
+  "fact": {
+    "value": null,
+    "label": null
+  },
+  "ratings": {
+    "logo": null,
+    "players": []
+  }
+}
