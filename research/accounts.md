@@ -131,7 +131,7 @@
 | 2026-12-16 | صورة رقم واحد | Andy Robertson is on 64 Premier League assists… | 349/2 | https://www.instagram.com/p/DhArC0BgUu7/ |
 | 2026-12-15 | ريل تصريح | Andoni Iraola insists the Carabao Cup is the perfect opportunity… | 274/0، مشاهدات 31,497 | https://www.instagram.com/reel/Dg-WJ7qAXSi/ |
 | 2026-12-15 | صورة رقم واحد | Among the 498 players to score 20+ goals… | 947/5 | https://www.instagram.com/p/Dg95Yceg8Bg/ |
-| 2026-12-14 | ريل تصريح | Enzo Maresca insists Man City must recapture their winning form… | 155/0، مشاهدات 14,119 | https://www.instagram.com/reel/Dg7OggmOq6D/ |
+| 2026-12-14 | ريل تصريح | Enzo Maresca insists Man City must recapture their winning form… | 155/0، مشاهدات 14,119 | https://www.instagram.com/reel/Dg7jCfRgFye/ |
 | 2026-12-14 | صورة رقم واحد | Liverpool have found themselves at the summit on 25 December… | 1,492/29 | https://www.instagram.com/p/Dg7OggmOq6D/ |
 
 - وسيط الإعجاب: 531. الأعلى: ريل تصريح ليفربول (4,188 إعجابًا و447,352 مشاهدة)، ثم في عينة 20 صورتا رقم واحد كبيرتان: 17,154 ([منشور](https://www.instagram.com/p/DgxTQ63gZeD/)، فيرتز 2026-12-10) و8,529 ([منشور](https://www.instagram.com/p/DguUZVLsOG_/)، برشلونة 400 هدف 2026-12-09). فرضية: الرقم عن نادٍ جماهيري في لحظته يفوق الرقم الدوري العام بأضعاف.
