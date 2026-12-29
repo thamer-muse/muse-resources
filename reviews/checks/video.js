@@ -34,7 +34,8 @@ const zone = (x0, x1, y0, y1) => frames.map((_, i) => i).filter(i => {
   for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) if (Math.abs(f[y * W + x] - b) > 40) n++;
   return n > 3;
 });
-const edge = zone(0, 7, 0, H).concat(zone(W - 7, W, 0, H)).sort((a, b) => a - b);
+// أول 30 بكسل من الأعلى لا تفحص هنا، فالشريط الملون بعرض الشاشة زينة وليس نصًا
+const edge = zone(0, 7, 3, H).concat(zone(W - 7, W, 3, H)).sort((a, b) => a - b);
 if (edge.length) bad.push(`محتوى أقرب من 70 بكسل إلى الحافة اليمنى أو اليسرى عند الثانية: ${spans([...new Set(edge)])}`);
 const low = zone(0, W, H - 48, H);
 if (low.length) bad.push(`محتوى خلف وصف التطبيق وأزراره (آخر 480 بكسل) عند الثانية: ${spans(low)}`);
