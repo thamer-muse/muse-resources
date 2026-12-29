@@ -1,5 +1,7 @@
 # الأدوات: المعتمد والممنوع
 
+**المهارات المختارة لمشروعنا، وطريقة تطبيقها: [skills.md](skills.md).** ابدأ بها.
+
 راجع كلاود هذه الأدوات في 28 ديسمبر 2026 بقراءة ملفاتها ورخصها، دون تشغيلها. لم نراجع كل المستودعات المذكورة في الملف الرئيسي. أي أداة ليست هنا تحتاج الفحص الموجود في آخر الصفحة.
 
 ## المعتمد
@@ -36,6 +38,19 @@
 | [memory-curator](https://github.com/Rick-newbit/memory-curator) | رخصة خاصة غير معتادة، ولا نحتاجه |
 | [openai/skills](https://github.com/openai/skills) | المستودع نفسه يعلن أنه متوقف |
 | مهارات الرفع والنشر والرد الآلي، مثل `tiktok-upload` و`instagram-automation` | المالك ينشر بنفسه |
+
+## راجعناها في 29 ديسمبر ولا نحتاجها الآن
+
+كلها MIT. قرأ كلاود ملف التعليمات الرئيسي لكل واحدة، ولم يشغلها ولم يفحص كل كودها. لا خطر ظاهر فيما قرأناه.
+
+| الأداة | السبب |
+|---|---|
+| [muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) | لتوليد فيديو بالذكاء الاصطناعي. فيديوهاتنا أرقام من قوالبنا |
+| [muse-active-learning](https://github.com/shuo4476-ship-it/muse-active-learning) | فكرته موجودة في القواعد المشتركة |
+| [muse-doctor](https://github.com/rinke-zk/muse-doctor) | يبحث عن مفاتيح مكشوفة. يفيد قبل إضافة أي مفتاح، ويحتاج قراءة كوده أولًا |
+| [muse-skill-scout](https://github.com/HUANG-J-J/muse-skill-scout) | يبحث عن مهارات جديدة. عندنا ما يكفي |
+
+مهارات الفيديو القصير في awesome-muse-skills مثل `short-form-video` و`video-typography`: رخصتها غير واضحة في فهرسها، فلا تنسخ منها.
 
 أدوات ثلاثية الأبعاد وBlender وWhisperX وتحسين الصور لا نحتاجها في النموذج الأول.
 
