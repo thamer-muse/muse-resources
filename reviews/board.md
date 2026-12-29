@@ -10,18 +10,18 @@
 
 | # | الوكيل | الناتج | الحالة |
 |---|---|---|---|
-| 1 | التدقيق | `research/tests/verification.md` | لم تبدأ |
-| 2 | البيانات | `research/tests/data.md` | لم تبدأ |
-| 3 | الجودة | `research/tests/quality.md` | لم تبدأ |
-| 4 | المحتوى | `research/tests/content.md` | لم تبدأ |
-| 5 | التصميم والفيديو | `research/tests/design.md` وصورة | لم تبدأ |
-| 6 | المنافسون | `research/tests/competitors.md` | لم تبدأ |
-| 7 | ترند الكرة | `research/tests/trends.md` | لم تبدأ |
-| 8 | الترند العام | `research/tests/general-trends.md` | لم تبدأ |
-| 9 | الانتشار | `research/tests/reach.md` | لم تبدأ |
-| 10 | الربح | `research/tests/earning.md` | لم تبدأ |
-| 11 | دوم نفسه | `research/tests/doom.md` | لم تبدأ |
-| 12 | دوم، الأدوات | `research/tests/tools.md` | لم تبدأ |
+| 1 | التدقيق | `research/tests/verification.md` | مقبولة |
+| 2 | البيانات | `research/tests/data.md` | مقبولة |
+| 3 | الجودة | `research/tests/quality.md` | مقبولة |
+| 4 | المحتوى | `research/tests/content.md` | مرفوضة، تعاد |
+| 5 | التصميم والفيديو | `research/tests/design.md` وصورة | مرفوضة، الصورة لم تصل |
+| 6 | المنافسون | `research/tests/competitors.md` | مقبولة |
+| 7 | ترند الكرة | `research/tests/trends.md` | مرفوضة، تعاد |
+| 8 | الترند العام | `research/tests/general-trends.md` | مقبولة |
+| 9 | الانتشار | `research/tests/reach.md` | مقبولة |
+| 10 | الربح | `research/tests/earning.md` | مقبولة |
+| 11 | دوم نفسه | `research/tests/doom.md` | مقبولة |
+| 12 | دوم، الأدوات | `research/tests/tools.md` | مرفوضة، تكمل |
 | 13 | التصميم، المهارة الجديدة | `research/tests/muse-toolkit.md` | لم تبدأ |
 
 ### بعد الاختبار
@@ -29,8 +29,13 @@
 | # | الموعد | الوكيل | المهمة | الناتج | الحالة |
 |---|---|---|---|---|---|
 | 14 | 8:30 مساءً | البيانات | [أماكن خطورة نيوم والأهلي](talks/2026-12-29-danger-map.md) | `data/2027-01-01-neom-ahli-danger.md` | لم تبدأ |
+| 22 | 8:30 مساءً | التصميم | إعادة: الصورة كملف نصي، وسؤال المهارة الجديدة. [النتيجة والإعادة](exam-result.md#الإعادة) | `research/tests/design.png.b64` و`muse-toolkit.md` | لم تبدأ |
+| 23 | 8:30 مساءً | المحتوى | إعادة بمعلومة جديدة. [النتيجة والإعادة](exam-result.md#الإعادة) | `research/tests/content-2.md` | لم تبدأ |
+| 24 | 8:30 مساءً | ترند الكرة | إعادة بموضوع جديد. [النتيجة والإعادة](exam-result.md#الإعادة) | `research/tests/trends-2.md` | لم تبدأ |
 | 15 | 8:30 مساءً | دوم | نتيجة الاختبار في البطاقة والدروس | `agents.md` و`lessons.md` | لم تبدأ |
+| 21 | 9 مساءً | دوم | تطبيق [المهارة الجديدة](muse-toolkit.md) على تصميم من عنده، قبل وبعد | `talks/muse-toolkit-result.md` | لم تبدأ |
 | 16 | 10:30 مساءً | المنافسون، ثم الانتشار | [الفحص الكامل للحسابات](accounts.md#الفحص-الكامل) | `research/accounts.md` | لم تبدأ |
+| 25 | 10:30 مساءً | دوم | إكمال اختبار الأدوات. [النتيجة والإعادة](exam-result.md#الإعادة) | `research/tests/tools-2.md` | لم تبدأ |
 
 ## الأربعاء 30 ديسمبر
 
@@ -40,4 +45,3 @@
 | 18 | 9 صباحًا | التصميم والفيديو، ثم الجودة | الفيديو المصلح، ينجح في [video.js](checks/README.md) | `prototype/2027-01-01-neom-ahli/` | لم تبدأ |
 | 19 | 4 عصرًا | البيانات، ثم التدقيق | [فحوصات الأهداف المتوقعة](talks/2026-12-29-pitchapi-review.md) | `data/2027-01-01-neom-ahli-pitchapi.md` | لم تبدأ |
 | 20 | 8 مساءً | المحتوى، ثم الجودة | النصوص النهائية لنيوم والأهلي حسب [الخطة](talks/2026-12-29-neom-ahli.md)، بعد اعتماد المالك | `prototype/2027-01-01-neom-ahli/` | لم تبدأ |
-| 21 | 9 مساءً | دوم | تطبيق [المهارة الجديدة](muse-toolkit.md) على تصميم من عنده، قبل وبعد | `talks/muse-toolkit-result.md` | لم تبدأ |
