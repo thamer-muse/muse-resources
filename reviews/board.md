@@ -22,7 +22,7 @@
 | 10 | الربح | `research/tests/earning.md` | مقبولة |
 | 11 | دوم نفسه | `research/tests/doom.md` | مقبولة |
 | 12 | دوم، الأدوات | `research/tests/tools.md` | مرفوضة، تكمل |
-| 13 | التصميم، المهارة الجديدة | `research/tests/muse-toolkit.md` | لم تبدأ |
+| 13 | التصميم، المهارة الجديدة | `research/tests/muse-toolkit.md` | لم تصل، انتقلت إلى المهمة 22 |
 
 ### بعد الاختبار
 
