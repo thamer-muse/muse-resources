@@ -1,6 +1,6 @@
 # Muse Resources
 
-**دوم والوكلاء: ابدأوا من [AGENTS.md](AGENTS.md).**
+**ابدأ من [AGENTS.md](AGENTS.md): الوكالة والأدوار ومكان كل ملف.**
 
 مجموعة روابط GitHub جُمعت من منشورين على X.
 
