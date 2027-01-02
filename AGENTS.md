@@ -43,5 +43,6 @@
 | `reviews/design/` | قوالب التصميم والفيديو |
 | `reviews/checks/` | أدوات الفحص |
 | `reviews/` | التعليمات التفصيلية والمهارات |
+| `.claude/skills/` | [مهارات كلود الجاهزة](.claude/skills/README.md)، وقواعد استخدامها |
 | `research/` | دراسة الحسابات، ونتائج اختبار الوكلاء في `research/live/` ([الخلاصة](reviews/agency-test.md)) |
 | `talks/` و`reviews/talks/` و`reviews/live/` و`reviews/doom-setup.md` | أرشيف العمل مع دوم، للرجوع فقط |
