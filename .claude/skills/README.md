@@ -39,5 +39,5 @@ export AGENT_BROWSER_EXECUTABLE_PATH=/opt/pw-browsers/chromium
 - قرأنا ملف التعليمات الرئيسي لكل مهارة، وكود تشغيل HyperFrames، وبحثنا في كل الملفات عن مفاتيح ونصوص مخفية واتصالات خارجية. لم نقرأ كل سطر في قوالب HyperFrames، ولا الكود الداخلي للبرنامجين.
 - تنبيهات Snyk: [HyperFrames](https://www.skills.sh/heygen-com/hyperframes/hyperframes/security/snyk) و[Agent Browser](https://www.skills.sh/vercel-labs/agent-browser/agent-browser/security/snyk) و[Find Skills](https://www.skills.sh/vercel-labs/skills/find-skills/security/snyk). كلها عن طبيعة عمل الأداة: قراءة محتوى من الإنترنت، وتثبيت أو تحديث مهارات. لم تذكر كودًا ضارًا. القواعد 2 و3 و4 و6 تغطيها.
 - جربنا HyperFrames 0.10.86: أخرج فيديو من ثانية واحدة بمقاس 1080×1920 ونص عربي سليم. وجربنا Agent Browser 0.45.1: فتح صفحة محلية وضغط زرًا.
-- لم ينجح أمر البحث `npx skills find` في بيئة كلاود. البديل: البحث في الويب عن صفحات skills.sh.
+- يعمل أمر البحث `npx skills find` بعد أن سمح المالك بموقع skills.sh.
 - لم ننسخ بقية مهارات HyperFrames، مثل `media-use` و`style-sampling` و`reverse-any-video`. الأولى تعتمد في جزء منها على خدمة HeyGen، ولم نفحصها.
